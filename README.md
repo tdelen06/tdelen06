@@ -4,6 +4,12 @@ I build software for engineering decisions, from reviewing an AI-generated plan 
 
 ## Featured projects
 
+### [E-Commerce Intelligence & Price Tracker](https://github.com/tdelen06/ecommerce-price-tracker)
+
+Which seller has the lowest price with stock available? Price Atlas collects synthetic HTML and JSON offers, tracks changes with SQLite window functions and serves a FastAPI dashboard with CSV and Excel exports.
+
+[Dashboard preview](https://github.com/tdelen06/ecommerce-price-tracker/blob/main/screenshots/overview.png) · [API examples](https://github.com/tdelen06/ecommerce-price-tracker#rest-api) · [30 passing tests](https://github.com/tdelen06/ecommerce-price-tracker#verification)
+
 ### [AI Agent Office](https://github.com/tdelen06/ai-agent-office)
 
 A local AI workflow routes a task to a specialist, generates test criteria and requests an independent review before a human decision. Follow a capacity check through the SQLite queue using an offline replay or connect a local model through LM Studio.
@@ -31,4 +37,4 @@ What happens when Friday overtime is cancelled? In this Excel VBA demo, two hour
 - **Data and business systems** · SQL, SQLite, Microsoft Access, Excel VBA, Outlook integration and ERP workflows
 - **Engineering and process automation** · Production planning, procurement, field reporting and continuous improvement
 
-These five independent demonstrations use synthetic data. Each repository documents its architecture, reproducible sample run, test coverage and differences from the original workflow.
+These six independent demonstrations use synthetic data. Each repository documents its architecture, reproducible sample run, test coverage and differences from the original workflow.
